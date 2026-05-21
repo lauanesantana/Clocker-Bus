@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clocker Bus - Login</title>
+    <link rel="icon" type="image/png" href="../imagens/favicon.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/cssL.css">
+</head>
+<body>
+
+     <!-- Lauane: Modal de feedback -->
+        <div id="modal-overlay" class="modal-overlay">
+            <div class="modal-box">
+                <p id="modal-mensagem"></p>
+                <button id="modal-fechar">Fechar</button>
+            </div>
+        </div>
+
+    <div class="background">
+
+        <div class="card">
+
+            <!-- LADO ESQUERDO -->
+            <div class="left">
+            
+
+                <div class="logo"></div>
+                <img src="../imagens/logo.png" alt="Clocker Bus" class="logo">
+            </div>
+
+            <!-- LADO DIREITO -->
+            <div class="right">
+                <div class="form-container">
+
+                    <h2>Faça seu login</h2>
+
+                    <div class="form-box">
+                        <form id="formLogin" novalidate>
+                            <input id="emailLogin" type="email" placeholder="Email" minlength="10">
+                            
+                            <div class="senha-container">
+                                <input id="senhaLogin" type="password" placeholder="Senha" pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&#]).{8,}$">
+                                <i class="fa-solid fa-eye olho-senha"></i>
+                            </div>
+
+                            <button type="submit">Entrar</button>
+                        </form>
+                    </div>
+
+                    <p class="register">
+                        Ainda não possui cadastro? <a href="./cadastro.html">Cadastre-se aqui</a>
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <footer>© 2026 Clocker Bus. Todos os direitos reservados. </footer>
+        <footer> Desenvolvido para disciplina de Interação Humano-Computador. </footer>
+
+    </div>
+
+    <script src="../js/cadastro.js"></script>
+
+</body>
+</html>

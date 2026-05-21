@@ -1,0 +1,190 @@
+.item-modal{
+    width: 100%;
+    margin: 30px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.item-modal .info{
+    padding-left: 8px;
+}
+
+.item-modal .trajeto{
+    font-family: 'Oswald', sans-serif;
+    font-size: large;
+    color: #1c595c;
+}
+
+.item-modal .select{
+    border: 1px solid #236e70;
+    border-radius: 15px;
+    background-color: transparent;
+    color: #1c595c;
+    padding: 4px 8px;
+}
+
+.item-modal.selecionado{
+    background-color: #f1fec633;
+    border-left: 8px solid #1c595c;
+}
+
+.item-modal.selecionado .select{
+    background-color: #236e70;
+    color: #f1fec6;
+}
+
+
+
+#listaItinerarios{
+    width: 90%;
+    margin: auto;
+}
+
+#listaItinerarios h5{
+    margin-top: 15px;
+    color: #04191f9a;
+    font-family: 'Oswald', sans-serif;
+}
+
+
+.cardSalvo{
+    margin-bottom: 30px;
+    width: 100%;
+    background-color: #f1fec6b6;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.cardSalvo .enderecos{
+    font-family: 'Oswald', sans-serif;
+    font-size: large;
+    color: #1c595c;
+}
+
+.cardSalvo .botoesI{
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+}
+
+
+.buscarPontos{
+    background-color: #34A0A4;
+    border: none;
+    border-radius: 15px;
+
+    font-size: 16px;
+    color: white;
+    width: 80px;
+    height: 30px;
+}
+
+.buscarPontos:hover{
+    background-color: #236e70;
+}
+
+.excluirItinerario{
+    background-color: #f86653;
+    border: none;
+    border-radius: 15px;
+
+    font-size: 16px;
+    color: white;
+    width: 80px;
+    height: 30px;
+}
+
+.excluirItinerario:hover{
+    background-color: #A31300;
+    color: white;
+}
+
+
+#pontosParada .modal-content{
+    border-radius: 15px;
+    font-size: 18px;
+    color: #04191f;
+}
+
+
+
+.colunasTabelas{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    align-items: start;
+    width: 100%;
+}
+
+
+.coluna-turno{
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+}
+
+
+.titulo-turno{
+    font-size: 1.5rem;
+    color: #04191f;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Lauane: ===== MODAL DE FEEDBACK ===== */
+.modal-feedback-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 25, 31, 0.45);
+    backdrop-filter: blur(3px);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-feedback-overlay.ativo {
+    display: flex;
+}
+
+.modal-feedback-box {
+    background: linear-gradient(160deg, #f5ffd6, #cee3dc);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    padding: 35px 30px 25px;
+    width: 340px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+#modal-feedback-msg {
+    color: #04191F;
+    font-family: 'Cambria', serif;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#modal-feedback-fechar {
+    padding: 8px 35px;
+    background-color: #34A0A4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+
+#modal-feedback-fechar:hover {
+    background-color: #236e70;
+}
