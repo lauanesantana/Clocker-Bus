@@ -1,0 +1,91 @@
+.espaco{
+    margin-top: 30px;
+}
+
+.funcaoConfig{
+    margin-left: 20px;
+}
+
+.funcaoConfig p{
+    color: rgb(75, 74, 74);
+}
+
+.icones{
+    display: flex;
+    gap: 15px;
+}
+
+.funcaoConfig i{
+    font-size: 30px;
+}
+
+.funcaoConfig button{
+    border: 3px solid gray;
+    border-radius: 20px;
+    color: gray;
+    font-size: 15px;
+    background-color: transparent;
+    padding: 5px;
+}
+
+.botao{
+    background-color: gray;
+}
+/* BOTÃO FAQ FLUTUANTE */
+#btnFaq {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--cor-texto-icone);
+    color: var(--cor-fundo-pontual);
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 999;
+    transition: 0.25s;
+}
+#btnFaq:hover {
+    background-color: #236e70;
+    transform: scale(1.1);
+}
+
+/* PERGUNTAS ACCORDION */
+.faq-item {
+    border-bottom: 1px solid var(--cor-detalhes);
+    padding: 14px 0;
+}
+.faq-item:last-child { border-bottom: none; }
+
+.faq-item summary {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    color: var(--cor-texto-icone);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+.faq-item summary::after {
+    content: '+';
+    font-size: 20px;
+    color: var(--cor-detalhes);
+    transition: 0.2s;
+}
+.faq-item[open] summary::after { content: '−'; }
+
+.faq-item p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--cor-texto-geral);
+    line-height: 1.6;
+    padding-left: 4px;
+}

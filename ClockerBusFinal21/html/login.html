@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clocker Bus - Login</title>
+    <link rel="icon" type="image/png" href="../imagens/favicon.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/cssL.css">
+</head>
+<body>
+    
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-box">
+            <p id="modal-mensagem"></p>
+            <button id="modal-fechar">Fechar</button>
+        </div>
+    </div>
+
+    <!-- BOTÃO FAQ -->
+<button id="btnFaq" title="Dúvidas Frequentes">?</button>
+
+    <!-- MODAL FAQ -->
+    <div class="modal fade" id="modalFaq" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+
+        <div class="modal-header" style="border-bottom: 2px solid var(--cor-detalhes);">
+            <h5 class="modal-title" style="font-family:'Oswald',sans-serif; text-transform:uppercase; color:var(--cor-texto-icone);">
+            <i class="fa-solid fa-circle-question" style="margin-right:8px;"></i>Dúvidas Frequentes
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body" style="padding: 10px 25px 20px;">
+
+            <details class="faq-item">
+            <summary>Como busco uma rota de ônibus?</summary>
+            <p>Na página inicial, digite seu destino no campo de busca e clique em <strong>Buscar</strong>. O sistema exibirá as rotas disponíveis que passam pelo local informado. Você também pode usar o mapa para visualizar as rotas geograficamente.</p>
+            </details>
+
+            <details class="faq-item">
+            <summary>Preciso me cadastrar para usar o sistema?</summary>
+            <p>A busca básica de rotas é livre. Porém, funcionalidades como <strong>Itinerários</strong> e <strong>Histórico</strong> exigem login. Para se cadastrar, clique em <em>Minha Conta</em> no menu superior e depois em <em>Cadastre-se ou faça seu login</em>.</p>
+            </details>
+
+            <details class="faq-item">
+            <summary>Como filtro rotas pela minha universidade?</summary>
+            <p>Clique no botão <strong>Filtrar</strong> ao lado do campo de busca. Selecione sua instituição de ensino na lista e clique em <strong>Salvar</strong>. As rotas serão filtradas de acordo com o destino da instituição escolhida.</p>
+            </details>
+
+            <details class="faq-item">
+            <summary>Como altero meu nome ou minha senha?</summary>
+            <p>Abra o menu <em>Minha Conta</em>, clique em <strong>Editar Perfil</strong> e preencha apenas os campos que deseja alterar — nome, senha atual e nova senha. Deixe em branco o que não quiser modificar e clique em <strong>Salvar</strong>.</p>
+            </details>
+
+            <details class="faq-item">
+            <summary>Para que serve o Histórico?</summary>
+            <p>O <strong>Histórico</strong> registra as rotas que você pesquisou ou utilizou. Ele facilita encontrar rapidamente uma rota que você já usou antes, sem precisar buscar novamente. O histórico fica salvo na sua conta.</p>
+            </details>
+
+        </div>
+
+        <div class="modal-footer">
+            <button type="button" class="botao botaoSalvar" data-bs-dismiss="modal" style="width:auto; padding: 0 20px;">Fechar</button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+    
+
+    <div class="background">
+
+        <div class="card">
+
+            <!-- LADO ESQUERDO -->
+            <div class="left">
+            
+
+                <div class="logo"></div>
+                <img src="../imagens/logo.png" alt="Clocker Bus" class="logo">
+            </div>
+
+            <!-- LADO DIREITO -->
+            <div class="right">
+                <div class="form-container">
+
+                    <h2>Faça seu login</h2>
+
+                    <div class="form-box">
+                        <form id="formLogin" novalidate>
+                            <input id="emailLogin" type="email" placeholder="Email" minlength="10">
+                            
+                            <div class="senha-container">
+                                <input id="senhaLogin" type="password" placeholder="Senha" pattern="^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&#]).{8,}$">
+                                <i class="fa-solid fa-eye olho-senha"></i>
+                            </div>
+
+                            <button type="submit">Entrar</button>
+                        </form>
+                    </div>
+
+                    <p class="register">
+                        Ainda não possui cadastro? <a href="./cadastro.html">Cadastre-se aqui</a>
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <footer>© 2026 Clocker Bus. Todos os direitos reservados. </footer>
+        <footer> Desenvolvido para disciplina de Interação Humano-Computador. </footer>
+
+    </div>
+    <script>
+        document.getElementById('btnFaq').addEventListener('click', function() {
+            new bootstrap.Modal(document.getElementById('modalFaq')).show();
+        });
+    </script>
+
+    <script src="../js/cadastro.js"></script>
+
+</body>
+</html>
