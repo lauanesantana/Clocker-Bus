@@ -62,5 +62,5 @@ Projeto acadêmico do curso de **Análise e Desenvolvimento de Sistemas, no IFSP
 
 - **Lauane Alves Santana** · [GitHub](https://github.com/lauanesantana)
 - **Maria Luiza Martins Nunes**
-- **Murilio Otávio Marquesini**
+- **Murilo Otávio Marquesini**
 - **Sarah Marques Pendenza**
