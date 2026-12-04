@@ -110,32 +110,23 @@ if(usuarioLogado){
         });
     }
 
-    abaItinerario.addEventListener('click', (e) => {
-        e.preventDefault();
-        showModal('Cadastre-se ou faça seu login em "Minha Conta" para acessar aos Itinerários!', function() {
-            window.location.replace('/index.html');
-        });
-    });
-
-    abaHistorico.addEventListener('click', (e) => {
-        e.preventDefault();
-        showModal('Cadastre-se ou faça seu login em "Minha Conta" para acessar ao Histórico!', function() {
-            window.location.replace('/index.html');
-    });
-});
-    /*if(abaItinerario && abaHistorico){
+    if(abaItinerario){
         abaItinerario.addEventListener('click', (e) => {
             e.preventDefault();
-            showModal('Cadastre-se ou faça seu login na aba "Minha Conta" para acessar aos Itinerários!');
-            window.location.replace('/index.html');
+            showModal('Cadastre-se ou faça seu login em "Minha Conta" para acessar aos Itinerários!', function() {
+                window.location.replace('/index.html');
+            });
         });
+    }
 
+    if(abaHistorico){
         abaHistorico.addEventListener('click', (e) => {
             e.preventDefault();
-            showModal('Cadastre-se ou faça seu login na aba "Minha Conta" para acessar ao Histórico!');
-            window.location.replace('/index.html');
+            showModal('Cadastre-se ou faça seu login em "Minha Conta" para acessar ao Histórico!', function() {
+                window.location.replace('/index.html');
+            });
         });
-    }*/ 
+    }
 }
 
 

@@ -42,7 +42,7 @@ npm install
 npm test
 ```
 
-Os testes cobrem cadastro, conta, histórico, itinerários e principais rotas.
+São 56 testes unitários, em 7 suítes, cobrindo cadastro, conta, histórico, itinerários e principais rotas.
 
 ## ▶️ Como executar
 
